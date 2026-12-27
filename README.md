@@ -20,7 +20,7 @@ I build ML and software projects, write occasionally, and do graphic design.
 | **[Binary-Calc](https://github.com/ikramakif42/Binary-Calc)** | Lexer and parser for binary arithmetic. | `C` · `Flex` · `Bison` |
 | **[OOP-Tutorials-Summer24](https://github.com/ikramakif42/OOP-Tutorials-Summer24)** | Starter code and guides for `CSC213` (Java OOP). | `Java` |
 
-Also built: **Chand Postal** (Eid postcard web app) and **Team Notice Board** (student forum and counsellor booking portal).
+Also built: **Chand Postal** (Eid postcard web app) and **[Team Notice Board](https://github.com/m-RaihanUrRashid/Notice-Board)** (student forum and counsellor booking portal).
 
 ---
 
